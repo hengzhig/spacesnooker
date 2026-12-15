@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Space Snooker</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>SPACE SNOOKER</h1>
+      <button id="reset" type="button">Restart</button>
+    </header>
+    <canvas id="table" width="550" height="300" aria-label="Snooker table. Drag back from the cue ball, then release to shoot."></canvas>
+    <footer>
+      <span id="status" aria-live="polite">Drag back from the cue ball, then release.</span>
+      <div class="side">
+        <span class="score">Potted <span id="potted">0</span></span>
+        Power<div class="meter"><span id="power"></span></div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
